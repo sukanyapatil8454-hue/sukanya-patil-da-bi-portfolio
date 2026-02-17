@@ -1,0 +1,65 @@
+📊 Sales Performance Analysis – India (Region-wise)
+
+🔹 Project Summary
+
+This project analyzes region-wise sales performance across India to uncover business trends and actionable insights. Using cleaned sales data, an interactive Power BI dashboard was created to help stakeholders track revenue, sales quantity, and regional growth patterns.
+
+🎯 Business Objectives
+
+Analyze sales performance by Indian regions (North, South, East, West, Central)
+
+Identify top-performing and low-performing regions
+
+Monitor revenue, sales volume, and trends over time
+
+Support data-driven decision-making
+
+🛠️ Tools & Skills Used
+
+Power BI – Data modeling, interactive dashboards
+
+DAX – KPIs, calculated measures, aggregations
+
+Excel – Data cleaning, formatting, preprocessing
+
+Data Analysis – Trend analysis, regional comparison
+
+📈 Key Insights
+
+Identified regions contributing the highest revenue and sales volume
+
+Compared performance across regions using KPIs and visuals
+
+Detected sales trends and seasonal patterns
+
+Enabled quick performance tracking through dynamic filters
+
+✅ Outcomes
+
+Developed a professional, resume-ready Power BI dashboard
+
+Improved clarity on regional sales distribution in India
+
+Demonstrated strong skills in data analysis, visualization, and business understanding
+
+📁 Repository Includes
+
+Sales dataset (raw & cleaned)
+
+Power BI dashboard file (.pbix)
+
+Project documentation
+
+🧹 Data Cleaning (Excel)
+Removed duplicate records
+
+Handled missing values
+
+Standardized region and date formats
+
+Excel Screenshot:
+
+Sales Anyalisis screenshot
+Sales Analysis power Bi Dashboard
+
+Indian Region Sales Dashboard Snip
